@@ -1,0 +1,9 @@
+{
+  "name": "common-app-practice",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node --test test/*.test.js"
+  }
+}
